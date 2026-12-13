@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لغز الميكروبات: قصة تفاعلية عن الميكروبات النافعة والضارة</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>🕵️‍♂️ لغز الميكروبات: نافعة أم ضارة؟</h1>
+    <p>قصة علمية تفاعلية • تحقيق، حوارات، ومواقف من الحياة اليومية</p>
+  </header>
+
+  <div class="journey-progress-wrap">
+    <div class="journey-progress-bar" id="journeyProgressBar"></div>
+  </div>
+
+  <nav class="nav-bar" id="navBar">
+    <button class="nav-btn active" onclick="goToScene(0)">الأهداف</button>
+    <button class="nav-btn" onclick="goToScene(1)">نواتج التعلم</button>
+    <button class="nav-btn" onclick="goToScene(2)">1. اللغز والتربة</button>
+    <button class="nav-btn" onclick="goToScene(3)">2. الغذاء والدواء</button>
+    <button class="nav-btn" onclick="goToScene(4)">3. الميكروبات الضارة</button>
+    <button class="nav-btn" onclick="goToScene(5)">4. الخرائط والوقاية</button>
+    <button class="nav-btn" onclick="goToScene(6)">5. تحدي المحقق</button>
+    <button class="nav-btn" onclick="goToScene(7)">تقرير المهمة</button>
+    <span class="hud-pill clues" id="cluesHud">🔎 الأدلة: 0 / 5</span>
+    <span class="hud-pill" id="stepIndicator">الخطوة 1 من 8 • 13%</span>
+  </nav>
+
+  <main class="container">
+
+    <!-- 0: الأهداف -->
+    <section class="scene active" id="scene-0">
+      <span class="scene-badge">ملف القضية • الأهداف والسؤال الكبير</span>
+      <h2>أهداف رحلة التحقيق في عالم الميكروبات</h2>
+      <p class="section-subtitle">
+        <strong>السؤال الكبير:</strong> كيف تكشف كائنات مجهرية لا تُرى بالعين المجردة أسراراً في خصوبة التربة وصناعة الغذاء والدواء، وفي الوقت نفسه تسبب أمراضاً كالدوسنتاريا والتايفود وكيف نقي أنفسنا؟
+      </p>
+
+      <div class="dialogue-card">
+        <span class="life-situation-tag">موقف يومي في البيت والمعمل</span>
+        <p class="dialogue-line"><span class="speaker-salma">سلمى:</span> «يا سيف، كيف يثبّت الفول النيتروجين في التربة ويُصنع الزبادي والخبز بميكروبات نافعة، بينما قد يسبب طعام أو ماء ملوث مرضاً خطيراً؟»</p>
+        <p class="dialogue-line"><span class="speaker-saif">سيف:</span> «لنبدأ التحقيق مع د. فريدة ونجمع 5 أدلة علمية لحل لغز الميكروبات!»</p>
+      </div>
+
+      <div class="split-feature">
+        <div class="feature-text-col">
+          <div class="callout-box">
+            أنت «مساعد المحقق سيف»؛ تواجه مواقف حياتية وتجمع 5 أدلة علمية لتكشف دور الميكروبات النافعة والضارة.
+          </div>
+
+          <ul class="feature-list">
+            <li>توضيح دور الميكروبات النافعة في الزراعة والتربة (البكتيريا العقدية وبكتيريا التحلل).</li>
+            <li>بيان استخدام الميكروبات النافعة في الغذاء والدواء (الزبادي، بنسليوم ريكفورتي، بنسليوم نوتاتم والبنسلين، والخميرة).</li>
+            <li>المقارنة بين الدوسنتاريا والتايفود من حيث المسبب ومكان الإصابة وطرق العدوى والوقاية والعلاج.</li>
+          </ul>
+
+          <div class="tag-row">
+            <span class="pill-tag">التحقيق واللغز</span>
+            <span class="pill-tag">مواقف يومية</span>
+            <span class="pill-tag">5 أدلة علمية</span>
+          </div>
+        </div>
+
+        <div class="feature-visual-col">
+          <div class="feature-visual-frame">
+            <img src="media/goals-visual.jpeg" alt="بطاقة الأهداف البصرية للميكروبات والمجهر والوقاية والنبات" onclick="openLightbox(this.src, this.alt)" />
+          </div>
+          <div class="visual-caption">تصميم بصري مولّد بالذكاء الاصطناعي • اضغط للتكبير.</div>
+        </div>
+      </div>
+
+      <div class="scene-footer">
+        <span></span>
+        <button class="action-btn" onclick="goToScene(1)">التالي: نواتج التعلم ⬅</button>
+      </div>
+    </section>
+
+    <!-- 1: نواتج التعلم -->
+    <section class="scene" id="scene-1">
+      <span class="scene-badge">ملف القضية • نواتج التعلم</span>
+      <h2>ماذا ستنجز بصفتك مساعد المحقق؟</h2>
+      <p class="section-subtitle">كل قرار تتخذه في موقف جديد يفتح دليلاً علمياً ويؤثر في مسار التحقيق.</p>
+
+      <div class="dialogue-card">
+        <span class="life-situation-tag">حوار داخل معمل المدرسة</span>
+        <p class="dialogue-line"><span class="speaker-farida">د. فريدة:</span> «أمامنا 5 قرارات مبنية على مواقف واقعية؛ استخدم الفهم العلمي لا التخمين لتفتح كل دليل.»</p>
+        <p class="dialogue-line"><span class="speaker-saif">سيف:</span> «جاهزون يا دكتورة! سنجمع الأدلة الخمسة ثم ندخل التحدي النهائي.»</p>
+      </div>
+
+      <div class="split-feature">
+        <div class="feature-text-col">
+          <div class="callout-box outcomes-box">
+            5 قرارات تفتح 5 أدلة، يليها اختبار من 10 أسئلة ونجمة التميز وتقرير المهمة.
+          </div>
+
+          <ul class="feature-list">
+            <li>الربط بين البكتيريا العقدية وبكتيريا التحلل وخصوبة التربة في المحاصيل البقولية.</li>
+            <li>تحليل مواقف حفظ الغذاء (مثل «ماذا لو تُرك الزبادي خارج الثلاجة؟») وفهم دور الفطريات والبكتيريا النافعة.</li>
+            <li>التمييز الدقيق بين إنتاميبا هيستوليتيكا (الدوسنتاريا) والسالمونيلا التيفية (التايفود) وسبل الوقاية.</li>
+          </ul>
+
+          <div class="tag-row">
+            <span class="pill-tag">قرارات بأثر</span>
+            <span class="pill-tag">خرائط ذهنية</span>
+            <span class="pill-tag">نجمة التميز</span>
+          </div>
+        </div>
+
+        <div class="feature-visual-col">
+          <div class="feature-visual-frame">
+            <img src="media/outcomes-visual.jpeg" alt="بطاقة نواتج التعلم البصرية للميكروبات مع قائمة المهام والرموز العلمية" onclick="openLightbox(this.src, this.alt)" />
+          </div>
+          <div class="visual-caption">تصميم بصري مولّد بالذكاء الاصطناعي • اضغط للتكبير.</div>
+        </div>
+      </div>
+
+      <div class="scene-footer">
+        <button class="action-btn secondary" onclick="goToScene(0)">➡ السابق: الأهداف</button>
+        <button class="action-btn" onclick="goToScene(2)">ابدأ التحقيق: المشهد 1 ⬅</button>
+      </div>
+    </section>
+
+    <!-- المشهد 1: اللغز والتربة (part1, part3, part4) -->
+    <section class="scene" id="scene-2">
+      <span class="scene-badge">المشهد 1 • بداية التحقيق</span>
+      <h2>لغز الميكروبات والتربة الزراعية</h2>
+
+      <div class="dialogue-card">
+        <span class="life-situation-tag">موقف واقعي: لماذا يزرع الفلاحون الفول والبرسيم والبسلة؟</span>
+        <p class="dialogue-line"><span class="speaker-salma">سلمى:</span> «لاحظتُ في الأرض الزراعية عقداً صغيرة على جذور البقوليات، وتحلل بقايا الجذور بعد الحصاد؛ ما دور الميكروبات هنا؟»</p>
+        <p class="dialogue-line"><span class="speaker-saif">سيف:</span> «البكتيريا العقدية وبكتيريا التحلل تعملان معاً لزيادة النيتروجين وخصوبة التربة! لنشاهد المقاطع القصيرة ثم نتخذ القرار الأول.»</p>
+      </div>
+
+      <div class="notes-grid">
+        <div class="note-card">
+          <h4>🌱 البكتيريا العقدية</h4>
+          <p>تعيش في جذور البقوليات (مثل الفول والبرسيم والبسلة) وتساعد في تثبيت النيتروجين لدعم نمو النبات.</p>
+        </div>
+        <div class="note-card">
+          <h4>🍂 بكتيريا التحلل</h4>
+          <p>تحلل بقايا الجذور والمواد العضوية في التربة وتحوّلها إلى مركبات نيتروجينية تزيد خصوبة التربة.</p>
+        </div>
+      </div>
+
+      <div class="video-grid">
+        <div class="media-card">
+          <h3>الجزء 1: مدخل اللغز والميكروسكوب</h3>
+          <video controls preload="metadata">
+            <source src="media/part1.mp4" type="video/mp4" />
+            متصفحك لا يدعم تشغيل الفيديو.
+          </video>
+          <p class="media-desc">بداية التحقيق في عالم الميكروبات غير المرئية.</p>
+        </div>
+        <div class="media-card">
+          <h3>الجزء 3: البكتيريا العقدية في الجذور</h3>
+          <video controls preload="metadata">
+            <source src="media/part3.mp4" type="video/mp4" />
+            متصفحك لا يدعم تشغيل الفيديو.
+          </video>
+          <p class="media-desc">دور البكتيريا العقدية على جذور البقوليات.</p>
+        </div>
+        <div class="media-card">
+          <h3>الجزء 4: بكتيريا التحلل وخصوبة التربة</h3>
+          <video controls preload="metadata">
+            <source src="media/part4.mp4" type="video/mp4" />
+            متصفحك لا يدعم تشغيل الفيديو.
+          </video>
+          <p class="media-desc">زيادة النيتروجين وخصوبة التربة الزراعية.</p>
+        </div>
+      </div>
+
+      <div class="decision-box">
+        <div class="decision-header">
+          <strong>🎯 نقطة القرار 1: دور الميكروبات في تربة البقوليات</strong>
+          <span class="decision-tag">يفتح الدليل 1 من 5</span>
+        </div>
+        <p class="decision-question">
+          إذا أراد مزارع تحسين خصوبة التربة لمحصول بقولي مثل الفول أو البرسيم، أي اختيار تختار لتسجيل الدليل الأول؟
+        </p>
+        <div class="decision-choices">
+          <button class="decision-btn" id="d1-c0" onclick="makeDecision(1, 0, false)">
+            أ) التخلص من بكتيريا التحلل لأنها تضر الجذور دائماً.
+          </button>
+          <button class="decision-btn" id="d1-c1" onclick="makeDecision(1, 1, true)">
+            ب) الاستفادة من البكتيريا العقدية في الجذور وبكتيريا التحلل لزيادة المركبات النيتروجينية وخصوبة التربة.
+          </button>
+          <button class="decision-btn" id="d1-c2" onclick="makeDecision(1, 2, false)">
+            ج) اعتبار الميكروبات في التربة بلا أي أثر على النيتروجين.
+          </button>
+        </div>
+        <div class="decision-outcome" id="d1-outcome"></div>
+      </div>
+
+      <div class="scene-footer">
+        <button class="action-btn secondary" onclick="goToScene(1)">➡ السابق: نواتج التعلم</button>
+        <button class="action-btn" onclick="goToScene(3)">التالي: الغذاء والدواء ⬅</button>
+      </div>
+    </section>
+
+    <!-- المشهد 2: الغذاء والدواء (part5, part7, part6 عبر التبويبات) -->
+    <section class="scene" id="scene-3">
+      <span class="scene-badge">المشهد 2 • الميكروبات النافعة في حياتنا</span>
+      <h2>الغذاء والدواء وموقف «ماذا لو؟»</h2>
+
+      <div class="story-consequence-banner" id="consequence-s2"></div>
+
+      <div class="dialogue-card">
+        <span class="life-situation-tag">موقف يومي وماذا لو؟: ماذا لو تُرك الزبادي خارج الثلاجة في جو دافئ؟</span>
+        <p class="dialogue-line"><span class="speaker-saif">سيف:</span> «يا د. فريدة، بكتيريا الزبادي تحوّل سكر اللاكتوز إلى حمض اللاكتيك؛ لكن ماذا لو تُرك وعاء الزبادي ساعات طويلة خارج الثلاجة في حرارة مرتفعة؟»</p>
+        <p class="dialogue-line"><span class="speaker-farida">د. فريدة:</span> «تنشيط الميكروبات وتكاثرها في الحرارة غير المناسبة يغيّر جودة الغذاء، بينما يخدمنا فطر بنسليوم ريكفورتي في الجبن، وبنسليوم نوتاتم في اكتشاف البنسلين، والخميرة في الخبز والفيتامينات!»</p>
+      </div>
+
+      <div class="organelle-tabs">
+        <button class="org-btn active" onclick="showMicrobeRole('yogurt', this)">🥛 الجزء 5: بكتيريا الزبادي</button>
+        <button class="org-btn" onclick="showMicrobeRole('penicillium', this)">💊 الجزء 7: فطرا البنسليوم</button>
+        <button class="org-btn" onclick="showMicrobeRole('yeast', this)">🍞 الجزء 6: فطر الخميرة</button>
+      </div>
+
+      <div class="org-panel" id="microbePanel">
+        <h3 id="micTitle">بكتيريا الزبادي وحفظ الغذاء في الثلاجة</h3>
+        <p id="micDesc">تحوّل سكر اللاكتوز في اللبن إلى حمض اللاكتيك لصناعة الزبادي، بينما يؤثر تركه خارج التبريد في حرارة مرتفعة على خصائصه.</p>
+        <div class="org-extra" id="micExtra">
+          <strong>ملاحظة «ماذا لو؟»:</strong> حفظ الزبادي في التبريد يبطئ التغيرات غير المرغوبة مقارنة بتركه خارجها.
+        </div>
+        <video id="micVideo" controls preload="metadata">
+          <source id="micVideoSrc" src="media/part5.mp4" type="video/mp4" />
+          متصفحك لا يدعم تشغيل الفيديو.
+        </video>
+
+        <div class="applied-layer-box">
+          <button class="applied-toggle-btn" type="button" onclick="toggleAppliedNote()">
+            🌱 طبقة اختيارية (تطبيقي/حياتي): ملاحظة من المطبخ
+          </button>
+          <div class="applied-note" id="appliedNote">
+            في المطبخ نرى أثر الميكروبات النافعة يومياً: تخمر العجين بالخميرة، وصناعة الزبادي، وأهمية الحفظ السليم للطعام في الثلاجة.
+          </div>
+        </div>
+      </div>
+
+      <div class="image-showcase">
+        <h3>🧊 مقارنة موقف «ماذا لو؟»: حفظ الزبادي في الثلاجة أم تركه خارجها؟</h3>
+        <img src="media/Gemini_Generated_Image_jyf5kzjyf5kzjyf5.jpeg" alt="مقارنة حفظ الزبادي في الثلاجة عند 4 درجات مئوية وتركه خارجها عند 30 درجة مئوية" onclick="openLightbox(this.src, this.alt)" />
+        <p class="image-caption">اضغط على الصورة لتكبيرها وتأمل الفرق بين الحفظ في الثلاجة وتركه خارجها.</p>
+      </div>
+
+      <div class="decision-box">
+        <div class="decision-header">
+          <strong>🎯 نقطة القرار 2: الغذاء والدواء وموقف الزبادي</strong>
+          <span class="decision-tag">يفتح الدليل 2 من 5</span>
+        </div>
+        <p class="decision-question">
+          أي عبارة تجمع بدقة بين دور الميكروبات النافعة في الغذاء والدواء ونتيجة ترك الزبادي في حرارة مرتفعة؟
+        </p>
+        <div class="decision-choices">
+          <button class="decision-btn" id="d2-c0" onclick="makeDecision(2, 0, false)">
+            أ) فطر بنسليوم نوتاتم يُستخدم لصناعة الخبز والزبادي فقط.
+          </button>
+          <button class="decision-btn" id="d2-c1" onclick="makeDecision(2, 1, true)">
+            ب) بكتيريا الزبادي تحوّل اللاكتوز لحمض اللاكتيك، وبنسليوم نوتاتم ارتبط باكتشاف البنسلين، وترك الزبادي في حرارة عالية يغيّر حالته.
+          </button>
+          <button class="decision-btn" id="d2-c2" onclick="makeDecision(2, 2, false)">
+            ج) جميع الفطريات والميكروبات ضارة ولا تُستخدم في الغذاء أو الدواء.
+          </button>
+        </div>
+        <div class="decision-outcome" id="d2-outcome"></div>
+      </div>
+
+      <div class="scene-footer">
+        <button class="action-btn secondary" onclick="goToScene(2)">➡ السابق: المشهد 1</button>
+        <button class="action-btn" onclick="goToScene(4)">التالي: الميكروبات الضارة ⬅</button>
+      </div>
+    </section>
+
+    <!-- المشهد 3: الميكروبات الضارة (part8, part9) -->
+    <section class="scene" id="scene-4">
+      <span class="scene-badge">المشهد 3 • كشف الخطر</span>
+      <h2>الميكروبات الضارة: الدوسنتاريا والتايفود</h2>
+
+      <div class="story-consequence-banner" id="consequence-s4"></div>
+
+      <div class="dialogue-card">
+        <span class="life-situation-tag">موقف واقعي: طعام وماء ملوثان في رحلة أو منزل</span>
+        <p class="dialogue-line"><span class="speaker-salma">سلمى:</span> «إذا تناول شخص طعاماً أو ماءً ملوثاً، كيف نفرّق بين الدوسنتاريا والتايفود؟»</p>
+        <p class="dialogue-line"><span class="speaker-saif">سيف:</span> «الدوسنتاريا تسببها إنتاميبا هيستوليتيكا في الأمعاء الغليظة عبر غذاء ملوث، بينما التايفود تسببه السالمونيلا التيفية في القناة الهضمية عبر غذاء وماء ملوثين وتصاحبها حمى شديدة! لنشاهد الجزأين ثم نتخذ القرارين.»</p>
+      </div>
+
+      <div class="notes-grid">
+        <div class="note-card">
+          <h4>🦠 الدوسنتاريا</h4>
+          <p>مسببها: <strong>إنتاميبا هيستوليتيكا</strong> • مكان الإصابة: <strong>الأمعاء الغليظة</strong> • العدوى: <strong>غذاء ملوث</strong>.</p>
+        </div>
+        <div class="note-card">
+          <h4>🌡️ التايفود</h4>
+          <p>مسببها: <strong>السالمونيلا التيفية</strong> • مكان الإصابة: <strong>القناة الهضمية</strong> • العدوى: <strong>غذاء وماء ملوثان</strong> • أعراضها: <strong>حمى شديدة</strong>.</p>
+        </div>
+      </div>
+
+      <div class="video-grid">
+        <div class="media-card">
+          <h3>الجزء 8: الإصابة في القناة الهضمية والأمعاء</h3>
+          <video controls preload="metadata">
+            <source src="media/part8.mp4" type="video/mp4" />
+            متصفحك لا يدعم تشغيل الفيديو.
+          </video>
+          <p class="media-desc">تأثير الميكروبات الضارة كالدوسنتاريا والتايفود على الجهاز الهضمي.</p>
+        </div>
+        <div class="media-card">
+          <h3>الجزء 9: الميكروبات المسببة للعدوى</h3>
+          <video controls preload="metadata">
+            <source src="media/part9.mp4" type="video/mp4" />
+            متصفحك لا يدعم تشغيل الفيديو.
+          </video>
+          <p class="media-desc">مسببات العدوى وأهمية الوقاية والنظافة.</p>
+        </div>
+      </div>
+
+      <div class="image-showcase">
+        <h3>🧼 موقف الوقاية والعدوى: النظافة تحمي من الأمراض</h3>
+        <img src="media/Gemini_Generated_Image_7havpu7havpu7hav.jpeg" alt="مقارنة بين طعام وماء ملوثين وأيدٍ غير نظيفة وبين غسل اليدين والغذاء والماء النظيف" onclick="openLightbox(this.src, this.alt)" />
+        <p class="image-caption">اضغط على الصورة لتكبيرها ومقارنة مسار العدوى بمسار الوقاية.</p>
+      </div>
+
+      <div class="decision-box">
+        <div class="decision-header">
+          <strong>🎯 نقطة القرار 3: تشخيص الدوسنتاريا</strong>
+          <span class="decision-tag">يفتح الدليل 3 من 5</span>
+        </div>
+        <p class="decision-question">
+          أي وصف يطابق مرض الدوسنتاريا بدقة؟
+        </p>
+        <div class="decision-choices">
+          <button class="decision-btn" id="d3-c0" onclick="makeDecision(3, 0, false)">
+            أ) تسببه بكتيريا الزبادي النافعة في الجذور.
+          </button>
+          <button class="decision-btn" id="d3-c1" onclick="makeDecision(3, 1, true)">
+            ب) تسببه إنتاميبا هيستوليتيكا ويصيب الأمعاء الغليظة نتيجة غذاء ملوث.
+          </button>
+          <button class="decision-btn" id="d3-c2" onclick="makeDecision(3, 2, false)">
+            ج) ينتقل فقط عبر استنشاق الهواء البارد دون أي ميكروب.
+          </button>
+        </div>
+        <div class="decision-outcome" id="d3-outcome"></div>
+      </div>
+
+      <div class="decision-box">
+        <div class="decision-header">
+          <strong>🎯 نقطة القرار 4: تمييز التايفود</strong>
+          <span class="decision-tag">يفتح الدليل 4 من 5</span>
+        </div>
+        <p class="decision-question">
+          ما الميكروب المسبب للتایفود وكيف ينتقل وما أبرز أعراضه؟
+        </p>
+        <div class="decision-choices">
+          <button class="decision-btn" id="d4-c0" onclick="makeDecision(4, 0, false)">
+            أ) فطر الخميرة وينتقل باللمس دون أعراض.
+          </button>
+          <button class="decision-btn" id="d4-c1" onclick="makeDecision(4, 1, false)">
+            ب) بكتيريا عقدية وتصيب أوراق النبات فقط.
+          </button>
+          <button class="decision-btn" id="d4-c2" onclick="makeDecision(4, 2, true)">
+            ج) السالمونيلا التيفية، وينتقل عبر غذاء وماء ملوثين، وتصاحبه حمى شديدة.
+          </button>
+        </div>
+        <div class="decision-outcome" id="d4-outcome"></div>
+      </div>
+
+      <div class="scene-footer">
+        <button class="action-btn secondary" onclick="goToScene(3)">➡ السابق: المشهد 2</button>
+        <button class="action-btn" onclick="goToScene(5)">التالي: الخرائط والوقاية ⬅</button>
+      </div>
+    </section>
+
+    <!-- المشهد 4: الخرائط والوقاية (part2 + الخريطتان) -->
+    <section class="scene" id="scene-5">
+      <span class="scene-badge">المشهد 4 • الخلاصة والخرائط الذهنية والوقاية</span>
+      <h2>ربط المفاهيم وخطة الوقاية</h2>
+
+      <div class="story-consequence-banner" id="consequence-s5"></div>
+
+      <div class="dialogue-card">
+        <span class="life-situation-tag">حوار الختام قبل التحدي: كيف نجمع الصورة الكاملة؟</span>
+        <p class="dialogue-line"><span class="speaker-farida">د. فريدة:</span> «الآن نراجع الخلاصة والخريطتين الذهنيتين للميكروبات النافعة والضارة لنربط بين النفع والضرر والوقاية والعلاج.»</p>
+        <p class="dialogue-line"><span class="speaker-saif">سيف:</span> «لنشاهد الجزء الثاني كخلاصة مقارنة ونستعرض الخريطتين ثم نتخذ القرار الخامس لفتح الدليل الأخير!»</p>
+      </div>
+
+      <div class="media-card" style="max-width: 640px; margin: 0 auto 20px;">
+        <h3>الجزء 2: مقارنة بين الميكروبات النافعة والضارة</h3>
+        <video controls preload="metadata">
+          <source src="media/part2.mp4" type="video/mp4" />
+          متصفحك لا يدعم تشغيل الفيديو.
+        </video>
+        <p class="media-desc">خلاصة سريعة توازن بين نفع الميكروبات وضررها قبل التحدي النهائي.</p>
+      </div>
+
+      <div class="image-showcase">
+        <h3>🗺️ الخريطة الذهنية: الميكروبات النافعة</h3>
+        <img src="media/Gemini_Generated_Image_wacwf4wacwf4wacw.jpeg" alt="خريطة ذهنية للميكروبات النافعة في الزراعة والتربة والغذاء والدواء" onclick="openLightbox(this.src, this.alt)" />
+        <p class="image-caption">الميكروبات النافعة في الزراعة والتربة والغذاء والدواء • اضغط للتكبير.</p>
+      </div>
+
+      <div class="image-showcase">
+        <h3>🗺️ الخريطة الذهنية: الميكروبات الضارة والوقاية</h3>
+        <img src="media/Gemini_Generated_Image_8k300r8k300r8k30.jpeg" alt="خريطة ذهنية للميكروبات الضارة والوقاية حول الدوسنتاريا والتايفود" onclick="openLightbox(this.src, this.alt)" />
+        <p class="image-caption">الدوسنتاريا والتايفود وطرق الوقاية والعلاج • اضغط للتكبير.</p>
+      </div>
+
+      <div class="decision-box">
+        <div class="decision-header">
+          <strong>🎯 نقطة القرار 5: سلوك الوقاية والسلامة</strong>
+          <span class="decision-tag">يفتح الدليل 5 من 5</span>
+        </div>
+        <p class="decision-question">
+          أي سلوك يومي يحمي بفاعلية من انتقال الأمراض الميكروبية المرتبطة بالغذاء والماء؟
+        </p>
+        <div class="decision-choices">
+          <button class="decision-btn" id="d5-c0" onclick="makeDecision(5, 0, false)">
+            أ) تناول طعام مكشوف وماء غير نظيف دون غسل اليدين.
+          </button>
+          <button class="decision-btn" id="d5-c1" onclick="makeDecision(5, 1, true)">
+            ب) الحفاظ على نظافة الغذاء والماء، وغسل اليدين جيداً، والمراجعة الطبية عند اللزوم.
+          </button>
+          <button class="decision-btn" id="d5-c2" onclick="makeDecision(5, 2, false)">
+            ج) تجاهل الأعراض الصحية وعدم مراجعة الطبيب مهما اشتدت الحمى.
+          </button>
+        </div>
+        <div class="decision-outcome" id="d5-outcome"></div>
+      </div>
+
+      <div class="scene-footer">
+        <button class="action-btn secondary" onclick="goToScene(4)">➡ السابق: المشهد 3</button>
+        <button class="action-btn" onclick="goToScene(6)">التالي: تحدي المحقق (10 أسئلة) ⬅</button>
+      </div>
+    </section>
+
+    <!-- المشهد 5: الاختبار (10 أسئلة) -->
+    <section class="scene" id="scene-6">
+      <span class="scene-badge">المشهد 5 • التحدي النهائي</span>
+      <h2>🎯 اختبار المحقق: اختبر معلوماتك عن الميكروبات (10 أسئلة)</h2>
+      <div class="story-box">
+        اكتب اسمك (اختياري) ثم أجب عن الأسئلة العشرة؛ ستظهر لك التغذية الراجعة والتفسير العلمي لكل سؤال، وعند الإتمام ستحصل على <strong>شعار النجمة الذهبية</strong> وتنتقل إلى <strong>تقرير المهمة</strong>.
+      </div>
+
+      <div class="student-name-box">
+        <label for="studentNameInput">👤 اسم الطالب / الطالبة:</label>
+        <input type="text" id="studentNameInput" placeholder="اكتب اسمك ليظهر في تقرير المهمة..." oninput="handleStudentNameChange()" />
+      </div>
+
+      <div class="quiz-summary-bar">
+        <span id="scoreDisplay">النتيجة: 0 / 10</span>
+        <span id="answeredDisplay">تمت الإجابة على: 0 من 10 أسئلة</span>
+        <button class="action-btn secondary" type="button" onclick="resetQuiz()">🔄 إعادة الاختبار</button>
+      </div>
+
+      <div class="quiz-item" data-q="1">
+        <p>1. أين تعيش البكتيريا العقدية التي تساعد في تثبيت النيتروجين؟</p>
+        <div class="quiz-options">
+          <button onclick="checkAnswer(this, true, 0)">على جذور البقوليات مثل الفول والبرسيم والبسلة</button>
+          <button onclick="checkAnswer(this, false, 1)">داخل الثلاجة فقط</button>
+          <button onclick="checkAnswer(this, false, 2)">في الأمعاء الغليظة للإنسان</button>
+        </div>
+        <div class="feedback"></div>
+        <div class="rationale">التفسير العلمي: البكتيريا العقدية ترتبط بجذور البقوليات وتسهم في تثبيت النيتروجين لدعم نمو النبات.</div>
+      </div>
+
+      <div class="quiz-item" data-q="2">
+        <p>2. ما دور بكتيريا التحلل في التربة؟</p>
+        <div class="quiz-options">
+          <button onclick="checkAnswer(this, false, 0)">إزالة النيتروجين من التربة تماماً</button>
+          <button onclick="checkAnswer(this, true, 1)">تحليل المواد العضوية وزيادة خصوبة التربة بالمركبات النيتروجينية</button>
+          <button onclick="checkAnswer(this, false, 2)">صناعة البنسلين فقط</button>
+        </div>
+        <div class="feedback"></div>
+        <div class="rationale">التفسير العلمي: بكتيريا التحلل تحلل بقايا الكائنات والمركبات العضوية لتزيد خصوبة التربة بالنيتروجين.</div>
+      </div>
+
+      <div class="quiz-item" data-q="3">
+        <p>3. ماذا تفعل بكتيريا الزبادي أثناء صناعة الزبادي؟</p>
+        <div class="quiz-options">
+          <button onclick="checkAnswer(this, true, 0)">تحوّل سكر اللاكتوز إلى حمض اللاكتيك</button>
+          <button onclick="checkAnswer(this, false, 1)">تحوّل الماء إلى زيت</button>
+          <button onclick="checkAnswer(this, false, 2)">تسبب مرض التايفود</button>
+        </div>
+        <div class="feedback"></div>
+        <div class="rationale">التفسير العلمي: بكتيريا الزبادي تحوّل سكر اللاكتوز في اللبن إلى حمض اللاكتيك.</div>
+      </div>
+
+      <div class="quiz-item" data-q="4">
+        <p>4. بأي فطر يرتبط اكتشاف البنسلين؟</p>
+        <div class="quiz-options">
+          <button onclick="checkAnswer(this, false, 0)">فطر الخميرة</button>
+          <button onclick="checkAnswer(this, true, 1)">فطر بنسليوم نوتاتم</button>
+          <button onclick="checkAnswer(this, false, 2)">إنتاميبا هيستوليتيكا</button>
+        </div>
+        <div class="feedback"></div>
+        <div class="rationale">التفسير العلمي: اكتشاف البنسلين يرتبط بفطر بنسليوم نوتاتم.</div>
+      </div>
+
+      <div class="quiz-item" data-q="5">
+        <p>5. بأي نوع من الجبن يرتبط فطر بنسليوم ريكفورتي؟</p>
+        <div class="quiz-options">
+          <button onclick="checkAnswer(this, true, 0)">جبن الريكفورد</button>
+          <button onclick="checkAnswer(this, false, 1)">الخبز فقط</button>
+          <button onclick="checkAnswer(this, false, 2)">الماء المقطر</button>
+        </div>
+        <div class="feedback"></div>
+        <div class="rationale">التفسير العلمي: يُستخدم فطر بنسليوم ريكفورتي في صناعة جبن الريكفورد.</div>
+      </div>
+
+      <div class="quiz-item" data-q="6">
+        <p>6. ما فائدة فطر الخميرة في حياتنا؟</p>
+        <div class="quiz-options">
+          <button onclick="checkAnswer(this, false, 0)">يسبب مرض الدوسنتاريا</button>
+          <button onclick="checkAnswer(this, true, 1)">يدخل في صناعة الخبز والفيتامينات ومضادات الأكسدة</button>
+          <button onclick="checkAnswer(this, false, 2)">يمنع نمو النباتات في التربة</button>
+        </div>
+        <div class="feedback"></div>
+        <div class="rationale">التفسير العلمي: فطر الخميرة له فوائد في صناعة الخبز وتوفير الفيتامينات ومضادات الأكسدة.</div>
+      </div>
+
+      <div class="quiz-item" data-q="7">
+        <p>7. ما الميكروب المسبب لمرض الدوسنتاريا؟</p>
+        <div class="quiz-options">
+          <button onclick="checkAnswer(this, false, 0)">السالمونيلا التيفية</button>
+          <button onclick="checkAnswer(this, true, 1)">إنتاميبا هيستوليتيكا</button>
+          <button onclick="checkAnswer(this, false, 2)">بكتيريا الزبادي</button>
+        </div>
+        <div class="feedback"></div>
+        <div class="rationale">التفسير العلمي: مرض الدوسنتاريا تسببه إنتاميبا هيستوليتيكا.</div>
+      </div>
+
+      <div class="quiz-item" data-q="8">
+        <p>8. أين يتركز تأثير مرض الدوسنتاريا؟</p>
+        <div class="quiz-options">
+          <button onclick="checkAnswer(this, false, 0)">في جذور النباتات</button>
+          <button onclick="checkAnswer(this, true, 1)">في الأمعاء الغليظة نتيجة غذاء ملوث</button>
+          <button onclick="checkAnswer(this, false, 2)">في أوراق الأشجار</button>
+        </div>
+        <div class="feedback"></div>
+        <div class="rationale">التفسير العلمي: تصيب الدوسنتاريا الأمعاء الغليظة وتنتقل غالباً عبر غذاء ملوث.</div>
+      </div>
+
+      <div class="quiz-item" data-q="9">
+        <p>9. ما الميكروب المسبب لمرض التايفود وما أبرز أعراضه؟</p>
+        <div class="quiz-options">
+          <button onclick="checkAnswer(this, false, 0)">الخميرة وتسبب تخمر العجين</button>
+          <button onclick="checkAnswer(this, false, 1)">البكتيريا العقدية وتزيد النيتروجين</button>
+          <button onclick="checkAnswer(this, true, 2)">السالمونيلا التيفية وتصاحبها حمى شديدة عبر غذاء وماء ملوثين</button>
+        </div>
+        <div class="feedback"></div>
+        <div class="rationale">التفسير العلمي: يسببه ميكروب السالمونيلا التيفية وينتقل عبر غذاء وماء ملوثين ويصاحبه حمى شديدة.</div>
+      </div>
+
+      <div class="quiz-item" data-q="10">
+        <p>10. ما أهم سلوكيات الوقاية من الدوسنتاريا والتايفود؟</p>
+        <div class="quiz-options">
+          <button onclick="checkAnswer(this, false, 0)">ترك الطعام مكشوفاً وعدم غسل اليدين</button>
+          <button onclick="checkAnswer(this, true, 1)">الحفاظ على نظافة الغذاء والماء، وغسل اليدين جيداً، والمراجعة الطبية</button>
+          <button onclick="checkAnswer(this, false, 2)">شرب ماء ملوث عند الشعور بالعطش</button>
+        </div>
+        <div class="feedback"></div>
+        <div class="rationale">التفسير العلمي: الوقاية تعتمد على نظافة الغذاء والماء وغسل اليدين والمراجعة الطبية والعلاج المناسب.</div>
+      </div>
+
+      <div class="post-quiz-star-banner" id="postQuizStarBanner">
+        <div class="star-badge-group">
+          <div class="golden-star-icon" id="quizStarIcon">⭐</div>
+          <div>
+            <h4 style="margin: 0 0 4px; color: #92400e;" id="quizStarTitle">شعار النجمة الذهبية</h4>
+            <p style="margin: 0; font-size: 0.92rem; color: #78350f;" id="quizStarDesc"></p>
+          </div>
+        </div>
+        <button class="action-btn" type="button" onclick="goToScene(7)">الانتقال إلى تقرير المهمة ⬅</button>
+      </div>
+
+      <div class="scene-footer">
+        <button class="action-btn secondary" onclick="goToScene(5)">➡ السابق: المشهد 4</button>
+        <button class="action-btn" onclick="goToScene(7)">عرض تقرير المهمة ⬅</button>
+      </div>
+    </section>
+
+    <!-- 7: تقرير المهمة -->
+    <section class="scene" id="scene-7">
+      <div class="report-header-card">
+        <div class="report-meta">الميكروبات • ملخص التحقيق • <span id="reportStudentName">الطالب / الطالبة: غير محدد</span></div>
+        <h2>تقرير المهمة</h2>
+        <p class="section-subtitle" style="margin-bottom: 0;">
+          راجع الأدلة التي جمعتها في القصة، والنهاية القصصية، ودرجة الاختبار، وحالة إتمام المهمة.
+        </p>
+      </div>
+
+      <div class="report-result-card">
+        <div class="result-top-row">
+          <h3 style="margin: 0; color: var(--primary-dark);">نتيجة مهمتك</h3>
+          <span class="status-chip incomplete" id="missionStatusChip">المهمة غير مكتملة</span>
+        </div>
+
+        <div class="ending-narrative-box" id="storyEndingBox">
+          <strong>سيف:</strong> «ما زال التحقيق مفتوحاً؛ أكمل نقاط القرار الخمس وأجب عن التحدي النهائي لنكتب خاتمة ملف الميكروبات!»
+        </div>
+
+        <div class="report-star-box">
+          <div class="golden-star-icon locked" id="reportStarIcon">⭐</div>
+          <div>
+            <div style="font-weight: 700; color: #92400e; margin-bottom: 3px;" id="reportStarHeading">
+              نجمة التميز الذهبية: بانتظار إتمام الاختبار
+            </div>
+            <div style="font-size: 0.9rem; color: #78350f;" id="reportStarCaption">
+              اجمع الأدلة الخمسة وأجب عن جميع الأسئلة العشرة وحقق 70% فأكثر للحصول على النجمة الذهبية.
+            </div>
+          </div>
+        </div>
+
+        <div class="clues-notebook">
+          <h4>📒 دفتر الأدلة المفتوحة في القصة</h4>
+          <ul class="clues-list" id="cluesNotebookList">
+            <li>لم يتم فتح أي دليل بعد؛ ابدأ بقرارات القصة في المشاهد 1 إلى 4.</li>
+          </ul>
+        </div>
+
+        <div style="font-size: 1.05rem; font-weight: 700;" id="reportScoreText">
+          الأدلة المجموعة: 0 من 5 • درجة الاختبار: 0 من 10 (0%) • الأسئلة المجابة: 0 من 10
+        </div>
+
+        <div class="progress-track">
+          <div class="progress-fill" id="reportProgressBar"></div>
+        </div>
+
+        <div class="requirement-banner" id="missionRequirementText">
+          اجمع الأدلة الخمسة من قرارات القصة وأجب عن جميع الأسئلة العشرة وحقق 70% فأكثر.
+        </div>
+
+        <div class="stations-grid" id="stationsGrid">
+          <div class="station-card">
+            <div class="station-title">الأهداف ونواتج التعلم</div>
+            <div class="station-state" id="st-0">لم يكتمل</div>
+          </div>
+          <div class="station-card">
+            <div class="station-title">المشهد 1: اللغز والتربة (القرار 1)</div>
+            <div class="station-state" id="st-2">لم يكتمل</div>
+          </div>
+          <div class="station-card">
+            <div class="station-title">المشهد 2: الغذاء والدواء (القرار 2)</div>
+            <div class="station-state" id="st-3">لم يكتمل</div>
+          </div>
+          <div class="station-card">
+            <div class="station-title">المشهد 3: الضارة (القرار 3 و4)</div>
+            <div class="station-state" id="st-4">لم يكتمل</div>
+          </div>
+          <div class="station-card">
+            <div class="station-title">المشهد 4: الخرائط والوقاية (القرار 5)</div>
+            <div class="station-state" id="st-5">لم يكتمل</div>
+          </div>
+          <div class="station-card">
+            <div class="station-title">المشهد 5: اختبار المحقق (10 أسئلة)</div>
+            <div class="station-state" id="st-6">لم يكتمل</div>
+          </div>
+        </div>
+
+        <div class="peer-reflection-box">
+          <h4>🤝 بطاقة تأمل وتجريب الأقران (موثّقة للتسليم وفق بطاقة التقييم)</h4>
+          <div style="font-size: 0.88rem; color: var(--muted);">
+            توثيق جلسة التجريب مع الأقران والتعديلات الثلاثة المنفذة مرتبة حسب الأثر:
+          </div>
+          <textarea id="peerNotesInput" rows="7" oninput="saveStateToStorage()">• بيانات المجرّب (النمط العملي/التطبيقي C وشمولي D): «أعجبني مدخل التحقيق وجمع الأدلة الخمسة والمقاطع القصيرة (part1–part9) والخرائط الذهنية، لكنني لم أفهم في البداية الفارق السريع بين مسبب الدوسنتاريا ومسبب التايفود، وأقترح إبراز المقارنة في بطاقات واضحة وموقف عملي للثلاجة والنظافة.»
+• التعديلات الثلاثة المنفذة مرتبة حسب الأثر:
+1) الأثر الأول (التفاعل والقرارات): إضافة شريط أثر ديناميكي في بداية المشاهد وخاتمة تلخص النفع والضرر والوقاية عند اكتمال الأدلة والاختبار.
+2) الأثر الثاني (قوة الحكاية والدقة العلمية): ربط مواقف واقعية (التربة، الزبادي والحرارة، الغذاء والماء الملوثين) بقرارات تفتح أدلة وتصحح الخطأ.
+3) الأثر الثالث (مراعاة أنماط هيرمان): الجمع بين الخرائط الذهنية البصرية والمقاطع القصيرة وطبقة التشبيه الحياتي التطبيقي.</textarea>
+        </div>
+
+        <div class="ai-disclosure-box">
+          <strong>تنويه الأمانة والذكاء الاصطناعي والتحقق العلمي:</strong> تم إنتاج الصور التوضيحية والخرائط الذهنية والمقاطع البصرية بأدوات الذكاء الاصطناعي لخدمة السرد التعليمي حول الميكروبات النافعة والضارة، مع مراجعة المحتوى العلمي والتحقق منه ومطابقته بالمرجع العلمي والمقرر الدراسي المعتمد، ومراعاة حقوق الصور والأصوات وتجنب انتحال أي شخصيات حقيقية.
+        </div>
+        <div class="report-actions">
+          <button class="outline-btn" type="button" onclick="goToScene(6)">العودة للاختبار</button>
+          <button class="outline-btn" type="button" onclick="resetFullJourney()">إعادة بدء القصة</button>
+        </div>
+      </div>
+
+      <div class="scene-footer">
+        <button class="action-btn secondary" onclick="goToScene(6)">➡ السابق: الاختبار</button>
+        <button class="action-btn" onclick="goToScene(0)">🔄 العودة لبداية القصة</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- نافذة تكبير الصور -->
+  <div class="lightbox-modal" id="lightboxModal" onclick="closeLightbox(event)">
+    <div class="lightbox-content" onclick="event.stopPropagation()">
+      <button class="lightbox-close" type="button" onclick="closeLightbox()">إغلاق ✕</button>
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
